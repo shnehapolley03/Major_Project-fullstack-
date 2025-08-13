@@ -1,0 +1,150 @@
+/* Reset and base styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #f6d365 0%, #fda085 100%);
+  color: #333;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px 20px;
+}
+
+.container {
+  background: #fff;
+  padding: 30px 40px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(255, 130, 130, 0.3);
+  width: 100%;
+  max-width: 700px;
+}
+
+h1 {
+  font-size: 2.8rem;
+  color: #ff4b5c;
+  margin-bottom: 20px;
+  text-align: center;
+  letter-spacing: 2px;
+}
+
+/* Form */
+form {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+input[type="text"],
+input[type="email"] {
+  flex: 1 1 45%;
+  padding: 14px 18px;
+  border: none;
+  border-radius: 10px;
+  font-size: 1rem;
+  box-shadow: 0 4px 10px rgba(253, 160, 133, 0.4);
+  transition: box-shadow 0.3s ease;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus {
+  outline: none;
+  box-shadow: 0 0 8px 2px #ff6f61;
+}
+
+button {
+  background: #ff6f61;
+  color: #fff;
+  border: none;
+  padding: 14px 24px;
+  border-radius: 12px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  flex: 1 1 150px;
+  font-weight: 600;
+  box-shadow: 0 5px 15px rgba(255, 111, 97, 0.5);
+}
+
+button:hover {
+  background: #ff4b5c;
+  transform: translateY(-2px);
+}
+
+button:active {
+  transform: translateY(1px);
+}
+
+/* Table styles */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 5px 25px rgba(255, 75, 92, 0.15);
+  background: #fff0f0;
+}
+
+thead {
+  background: #ff6f61;
+  color: white;
+}
+
+thead th {
+  padding: 15px 20px;
+  font-weight: 700;
+  font-size: 1.1rem;
+  text-align: left;
+}
+
+tbody tr {
+  border-bottom: 1px solid #ffb3aa;
+  transition: background-color 0.3s ease;
+}
+
+tbody tr:hover {
+  background-color: #ffe2de;
+}
+
+tbody td {
+  padding: 15px 20px;
+  font-size: 1rem;
+  color: #555;
+}
+
+/* Action buttons */
+button.delete-btn {
+  background: #ff3b3b;
+  margin-left: 8px;
+  box-shadow: 0 4px 12px rgba(255, 59, 59, 0.6);
+}
+
+button.delete-btn:hover {
+  background: #e02b2b;
+}
+
+button.delete-btn:active {
+  transform: translateY(1px);
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  form {
+    flex-direction: column;
+  }
+  input[type="text"],
+  input[type="email"],
+  button {
+    flex: 1 1 100%;
+  }
+  thead th, tbody td {
+    padding: 12px 10px;
+  }
+}
